@@ -130,6 +130,16 @@ function renderInstagram(block) {
 }
 
 function appendRichText(paragraph, block) {
+  if (block.href) {
+    const link = element("a", "", block.text);
+    link.href = block.href;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.style.color = "inherit";
+    link.style.textDecoration = "underline";
+    paragraph.append(link);
+    return;
+  }
   if (block.strikeText && block.text?.includes(block.strikeText)) {
     const strikeStart = block.text.indexOf(block.strikeText);
     paragraph.append(document.createTextNode(block.text.slice(0, strikeStart)));
