@@ -129,6 +129,17 @@ function renderInstagram(block) {
   return figure;
 }
 
+function renderRelated(block) {
+  const card = element("a", "related-card");
+  card.href = block.href;
+  card.target = "_blank";
+  card.rel = "noopener noreferrer";
+  card.append(element("span", "related-eyebrow", "RELATED READING //"));
+  card.append(element("span", "related-title", block.text));
+  card.append(element("span", "related-action", "OPEN ARTICLE ↗"));
+  return card;
+}
+
 function appendRichText(paragraph, block) {
   if (block.href) {
     const link = element("a", "", block.text);
