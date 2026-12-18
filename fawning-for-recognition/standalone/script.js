@@ -183,11 +183,14 @@ function renderArticle() {
     const wrapper = element("div", "article-block");
     if (block.heading) wrapper.append(element("h2", "", block.heading));
 
-    if (block.image) {
+    if (block.href) {
+      wrapper.append(renderRelated(block));
+    } else if (block.image) {
       wrapper.append(renderImage(block));
     } else if (block.instagramUrl) {
       wrapper.append(renderInstagram(block));
     } else {
+
       const classes = [
         block.type === "callout" ? "callout" : "",
         block.type === "quote" ? "quote" : "",
