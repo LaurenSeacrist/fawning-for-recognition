@@ -17,11 +17,8 @@ export const article = {
       { text: `I had internalized the idea that I needed to endure the unpleasant parts of life to reach something worthwhile.` },
       { text: `I carried that mindset into adulthood, including my experiences within the autistic advocacy community.` },
       { text: `I even sacrificed my sanity to go back to Albuquerque, New Mexico, 8 years after having to flee 30-something years of domestic abuse and control. Where 80% to 95% of my adult trauma occurred. Just to gain a presence within the online community. You can view the article right below.` },
-{ 
-  bold: true,
-  href: "https://laurenseacrist.github.io/when-advocate-becomes-gatekeeper/",
-  text: `When an Advocate Becomes the Gatekeeper: My Encounter with Temple Grandin and the complexities of Epistemic Injustice within the Autistic Community`
-},
+
+  { bold: true, href: "https://laurenseacrist.github.io/when-the-advocate-becomes-the-gatekeeper/when-advocate-becomes-gatekeeping/standalone/", text: `When an Advocate Becomes the Gatekeeper: My Encounter with Temple Grandin and the complexities of Epistemic Injustice within the Autistic Community` },
       { text: `When someone with an established audience offered me the chance to participate, I saw it as a chance to grow. I wanted to believe that being welcomed into someone’s online space meant they also respected me as an individual. Even a friend, really…` },
       { text: `But I was still struggling with something I didn’t fully recognize at the time:` },
       { enlarged: true, bold: true, highlight: true, text: `Fawning.` },
