@@ -530,3 +530,51 @@ footer p {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Related Reading Card */
+
+.related-card {
+  display: block;
+  margin: 0 0 2rem;
+  padding: 1.25rem 1.5rem;
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--primary);
+  background: var(--card);
+  color: var(--article-heading);
+  text-decoration: none;
+}
+
+.related-card span {
+  display: block;
+}
+
+.related-eyebrow,
+.related-action {
+  font-family: "JetBrains Mono", monospace;
+  letter-spacing: 0.12em;
+}
+
+.related-eyebrow {
+  margin-bottom: 0.5rem;
+  color: var(--primary);
+  font-size: 0.52rem;
+}
+
+.related-title {
+  font-family: "Chakra Petch", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.related-action {
+  margin-top: 0.75rem;
+  color: var(--article-body);
+  font-size: 0.55rem;
+}
+
+.related-card:hover,
+.related-card:focus-visible {
+  border-color: var(--primary);
+  outline: none;
+}
